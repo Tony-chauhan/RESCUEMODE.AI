@@ -1,0 +1,6 @@
+{
+  "name": "RescueMode.ai - Hackathon Submission",
+  "description": "Interactive presentation and functional prototype of RescueMode.ai, the agentic Last-Minute Life Saver AI productivity companion for the Vibe2Ship Hackathon.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
